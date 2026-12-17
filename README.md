@@ -7,9 +7,13 @@ with a decentralized trail that is hard to burn.
 
 
 IPFS: https://bafybeig24qdh7kiiy6hzeivbtaur73pe2cgdyr77cefs6tvlxzxfwudgwi.ipfs.w3s.link/
+
 Homepage: https://www.jimcraddock.com/
+
 Compilation: https://jimcraddock.com/redacted-science-compilation.html
+
 Arweave Homepage: https://redactedscience.ar.io/index.html
+
 Nostr npub: npub1w0v2psmnnsq23qpwum66hc8wxvxc083t6xpndmx28z3qtsv9xutsfjz2tf
 
 Candida
